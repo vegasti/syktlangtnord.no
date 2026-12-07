@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Rawbyte logo, runde 11: den røde.">
+<title>Rawbyte · runde 11 · den røde</title>
+<link rel="stylesheet" href="https://use.typekit.net/sbv2wli.css">
+<style>
+:root{--krem:#f5f0eb;--beige:#c4bba7;--rod:#78384b;--rodMork:#5e2a3a;--gronn:#325f4e;--blekk:#2b2829;--fg:#1d1d1f;--svak:#6f6a64;--linje:rgba(29,29,31,.1);--meno:meno-banner,Georgia,serif;--fut:futura-pt,Futura,"Century Gothic",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--krem);color:var(--fg);font:400 18px/1.55 var(--fut);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--meno);font-weight:900;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+svg{display:block}
+.inn{max-width:1180px;margin:0 auto;padding:0 28px}
+.merke{font:500 12px var(--fut);letter-spacing:.18em;text-transform:uppercase;color:var(--svak)}
+.logo8{display:block;overflow:visible}
+.rs{display:block;height:1.876em;width:auto}
+.endo{font-family:var(--meno);font-style:italic;font-size:.3em;margin-top:.75em;opacity:.85;white-space:nowrap}
+.endo b{font-style:normal;font-weight:800}
+body.uten-endo .endo{display:none}
+
+.hero{padding-top:80px;padding-bottom:34px}
+.hero h1{font-size:clamp(42px,6vw,84px);line-height:.98;margin:18px 0 22px}
+.hero p{max-width:60ch;font-size:19px;color:#3a3835}
+.par{margin-top:36px;border-radius:22px;background:var(--rod);color:var(--beige);padding:clamp(48px,7vw,96px) clamp(32px,6vw,88px);display:flex;flex-wrap:wrap;gap:1.2em 2.4em;align-items:flex-start;font-size:clamp(30px,4.4vw,60px)}
+.par figure{margin:0;display:flex;flex-direction:column}
+.par figcaption{font:500 11px var(--fut);letter-spacing:.16em;text-transform:uppercase;opacity:.55;margin-top:1.6rem}
+
+.verktoy{position:sticky;top:0;z-index:5;background:rgba(245,240,235,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linje)}
+.verktoy .inn{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-top:10px;padding-bottom:10px;font-size:14px}
+.bryter{display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(29,29,31,.06)}
+.bryter span{padding:0 6px 0 10px;color:var(--svak)}
+.bryter button{border:0;background:none;font:inherit;padding:4px 12px;border-radius:999px;cursor:pointer;color:var(--svak)}
+.bryter button[aria-pressed=true]{background:#fff;color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.verktoy label{display:flex;gap:6px;align-items:center;color:var(--svak);cursor:pointer}
+.hopp{margin-left:auto;display:flex;gap:6px}
+.hopp a{text-decoration:none;font:500 13px var(--fut);padding:4px 9px;border-radius:999px;border:1px solid var(--linje)}
+
+section{padding:64px 0 0}
+.sek-hode{max-width:62ch;margin-bottom:28px}
+.sek-hode h2{font-size:clamp(30px,3.4vw,46px);line-height:1.05;margin:10px 0 10px}
+.sek-hode p{color:var(--svak)}
+
+.forslag{padding:30px 0 42px;border-top:1px solid var(--linje)}
+.f-hode{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 40px;align-items:baseline;margin-bottom:22px}
+.f-hode h3{font-size:32px;line-height:1.05;margin-top:6px}
+.f-hode p{color:#3a3835}
+.prover{display:flex;gap:10px;margin-top:10px}
+.prover i{display:flex;align-items:center;gap:7px;font:500 12px var(--fut);font-style:normal;color:var(--svak)}
+.prover i::before{content:"";width:16px;height:16px;border-radius:4px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.flater{display:grid;grid-template-columns:1.55fr 1fr;gap:14px}
+.flate{border-radius:18px;min-height:340px;display:flex;align-items:center;padding:48px clamp(30px,5vw,70px);min-width:0;font-size:clamp(34px,4.6vw,62px)}
+.flate.ikon{justify-content:center;flex-direction:column;gap:22px;font-size:16px}
+.flate.ikon .stor{width:min(176px,70%);height:auto;filter:drop-shadow(0 12px 22px rgba(40,15,25,.25))}
+.smaa{display:flex;gap:14px;align-items:flex-end}
+.smaa span{display:flex;flex-direction:column;align-items:center;gap:6px;font:500 10.5px var(--fut);letter-spacing:.06em}
+.smaa b{font-weight:500;opacity:.6}
+.ref{opacity:.92}
+
+.bruk{display:grid;grid-template-columns:1.1fr 1fr;gap:14px}
+.mock{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--linje);background:#fff;display:flex;flex-direction:column}
+.mock figcaption{font:500 11px var(--fut);letter-spacing:.16em;text-transform:uppercase;color:var(--svak);padding:14px 18px;border-bottom:1px solid var(--linje)}
+.splash{flex:1;min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;font-size:40px}
+.splash .s-ikon{width:118px;height:118px;filter:drop-shadow(0 12px 24px rgba(0,0,0,.25))}
+.splash .last{width:120px;height:2px;border-radius:2px;background:currentColor;opacity:.25;position:relative;overflow:hidden}
+.splash .last i{position:absolute;inset:0 auto 0 0;width:40%;background:currentColor;opacity:1;animation:last 1.6s ease-in-out infinite}
+@keyframes last{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+.nett{flex:1;display:flex;flex-direction:column}
+.n-nav{display:flex;align-items:center;gap:26px;padding:22px 30px;font-size:15px}
+.n-nav .n-logo{font-size:19px;margin-right:auto}
+.n-nav b{font-weight:500;padding:7px 15px;border-radius:999px}
+.n-hero{flex:1;padding:40px 30px 46px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
+.n-hero h4{font:900 clamp(30px,3.4vw,44px)/1.02 var(--meno);margin:0}
+.n-hero p{max-width:34ch;opacity:.8;font-size:16px}
+.tb{display:flex;gap:6px;align-items:center;justify-content:center;padding:12px;background:#202022;border-radius:0}
+.tb i{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.tb i.n{background:rgba(255,255,255,.08)}
+.tb i.v{background:rgba(255,255,255,.12);position:relative}
+.tb i.v::after{content:"";position:absolute;bottom:-5px;width:12px;height:3px;border-radius:2px;background:#9ab}
+.tb.lys{background:#f1eee9}
+.tb.lys i.n{background:rgba(0,0,0,.06)}
+.tb.lys i.v{background:rgba(0,0,0,.08)}
+
+footer{padding-top:70px;padding-bottom:90px;color:var(--svak);max-width:66ch}
+footer b{color:var(--fg)}
+@media (max-width:900px){.flater,.bruk,.f-hode{grid-template-columns:1fr}.hopp{margin-left:0}}
+</style>
+</head>
+<body>
+
+<header class="hero inn">
+  <p class="merke">Rawbyte · logo · runde 11 · <a href="runde10.html">runde 10</a> · <a href="runde8.html">runde 8</a></p>
+  <h1>Den røde</h1>
+  <p>Logoen fra runde 8, med «raw» over «byte» og begge linjene i Meno Banner Black, satt i Raw Studios’ røde farge (#78384b). Under ser du den beige teksten på rødt, slik du skisserte den, ved siden av Raw Studios-logoen i samme farger. Så kommer fem andre måter å bruke den røde på, og den grønne fra runde 8 til sammenligning. Bryteren øverst bytter «byte» mellom Meno og Futura.</p>
+  <div class="par" id="par"></div>
+</header>
+
+<nav class="verktoy"><div class="inn" id="verktoy"></div></nav>
+
+<main class="inn">
+  <section>
+    <div class="sek-hode"><p class="merke">159–164</p><h2>Seks måter å bruke den røde på</h2><p>Hver farge vises som logo og som ikon i 16, 32 og 48 px. Fargene er hentet fra Illustrator-fila: rød #78384b, beige #c4bba7, grønn #325f4e.</p></div>
+    <div id="forslag"></div>
+  </section>
+  <section>
+    <div class="sek-hode"><p class="merke">I bruk</p><h2>Slik ser den ut i appen og på nett</h2><p>Velg en farge, så tegnes oppstartsbildet, nettsida og oppgavelinja med den.</p></div>
+    <div class="bryter" id="bBruk" style="display:inline-flex;margin-bottom:16px"></div>
+    <div class="bruk" id="bruk"></div>
+  </section>
+</main>
+
+<footer class="inn"><p><b>Si hvilket nummer som er nærmest</b>, og om «byte» skal stå i Meno eller Futura. Da tegnes det ferdig med rene vektorstier, ikonsett og en lys og en mørk utgave.</p></footer>
+
+<script src="motor.js"></script>
+<script src="runde4-meno.js"></script>
+<script src="runde7-kjerne.js"></script>
+<script src="runde8.js"></script>
+<script src="rs-sti.js"></script>
+<script>
+const F = { rod: '#78384b', beige: '#c4bba7', krem: '#f5f0eb', gronn: '#325f4e', blekk: '#2b2829' };
+/* Hver farge: bakgrunn, raw, byte, og flisas toning (lys topp, mørk bunn) */
+const FARGER = [
+  { nr: 159, navn: 'Beige på rød', bg: F.rod, raw: F.beige, byte: F.beige, flis: ['#83404f', '#69303f'], tekst: 'Som skissen din. Beige og rødt er begge dempet, så kontrasten er myk og varm. Står best stort; i 16 px er den svakere enn de andre.' },
+  { nr: 160, navn: 'Krem på rød', bg: F.rod, raw: F.krem, byte: F.krem, flis: ['#83404f', '#69303f'], tekst: 'Samme røde, men krem i stedet for beige. Mer kontrast, så ikonet leses bedre i oppgavelinja.' },
+  { nr: 161, navn: 'Rød på beige', bg: F.beige, raw: F.rod, byte: F.rod, flis: ['#ccc4b1', '#b8ae99'], tekst: 'Snudd: rød tekst på beige. Roligere flate, og den røde blir en tydelig signatur i teksten.' },
+  { nr: 162, navn: 'Rød på krem', bg: F.krem, raw: F.rod, byte: F.rod, flis: ['#fbf8f4', '#ebe3da'], tekst: 'Rød tekst på den lyse kremfargen vi bruker i Rawbyte i dag. Den enkleste å sette inn i appen og på nett.' },
+  { nr: 163, navn: 'Rød byte', bg: F.krem, raw: F.blekk, byte: F.rod, flis: ['#fbf8f4', '#ebe3da'], tekst: '«raw» i samme mørke farge som Raw Studios-logoen, «byte» i rødt. Samme idé som mint-byte i runde 8, men med den røde.' },
+  { nr: 164, navn: 'Beige byte på rød', bg: F.rod, raw: F.krem, byte: F.beige, flis: ['#83404f', '#69303f'], tekst: '«raw» i krem og «byte» i beige på rødt. Ordene skilles bare så vidt, slik at «raw» står fram.' },
+];
+const GRONN = { nr: '', navn: 'Grønn (runde 8)', bg: F.gronn, raw: F.krem, byte: F.krem, flis: ['#3b6d5a', '#2c5545'], tekst: 'Til sammenligning: slik den så ut i runde 8.', ref: true };
+let font = 'meno', endo = true, bruk = 159;
+
+const bryter = (id, navn, valg, naa) => `<div class="bryter" id="${id}" role="group" aria-label="${navn}">${navn ? `<span>${navn}</span>` : ''}${valg.map(([v, t]) => `<button data-v="${v}" aria-pressed="${String(v) === String(naa)}">${t}</button>`).join('')}</div>`;
+const rsLogo = farge => `<svg class="rs" viewBox="${RS_LOGO.vb}" fill="${farge}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Raw Studios">${RS_LOGO.d}</svg>`;
+
+function tegn() {
+  const K = R7, K8 = R8, v = font === 'meno' ? K8.konsepter[0].varianter[0] : K8.konsepter[1].varianter[0], k = font === 'meno' ? K8.konsepter[0] : K8.konsepter[1];
+  K8.logoOppsett = 'rs';
+  const logo = f => `<div>${K8.logo(v, { raw: f.raw, byte: f.byte }, { oppsett: 'rs' })}<div class="endo">by <b>raw studios</b></div></div>`;
+  /* Ikonet: legg fargen inn som tema i runde 7-motoren og tegn med runde 8 sitt ikon */
+  const ikon = (f, px, cls = '') => { const id = 't' + (f.nr || 'g'); K.TEMA[id] = { bg: f.flis, raw: f.raw, byte: f.byte, px: f.byte, scene: 'mork' }; K8.tema = id;
+    return K.svg(k.ikon(RB.uid(), { px: px || 512 }, v), px, cls); };
+
+  document.getElementById('par').innerHTML = `<figure>${rsLogo(F.beige)}<figcaption>Raw Studios</figcaption></figure><figure>${logo(FARGER[0])}<figcaption>Rawbyte</figcaption></figure>`;
+
+  document.getElementById('forslag').innerHTML = [...FARGER, GRONN].map(f => `
+    <article class="forslag${f.ref ? ' ref' : ''}" id="f${f.nr || 'gronn'}">
+      <div class="f-hode"><div><p class="merke">${f.nr || 'Til sammenligning'}</p><h3>${f.navn}</h3>
+        <div class="prover">${[...new Set([f.bg, f.raw, f.byte])].map(c => `<i style="--c:${c}">${c}</i>`).join('')}</div></div><p>${f.tekst}</p></div>
+      <div class="flater">
+        <div class="flate" style="background:${f.bg};color:${f.raw}">${logo(f)}</div>
+        <div class="flate ikon" style="background:${f.bg === F.rod || f.bg === F.gronn ? '#eae4dd' : '#2a2627'};color:${f.bg === F.rod || f.bg === F.gronn ? F.blekk : F.krem}">
+          ${ikon(f, 0, 'stor')}
+          <div class="smaa">${[48, 32, 16].map(px => `<span>${ikon(f, px)}<b>${px}</b></span>`).join('')}</div>
+        </div>
+      </div>
+    </article>`).join('');
+
+  const f = FARGER.find(x => x.nr === bruk), lysBg = f.bg !== F.rod;
+  document.getElementById('bBruk').outerHTML = bryter('bBruk', '', FARGER.map(x => [x.nr, x.nr + ' ' + x.navn]), bruk);
+  document.getElementById('bruk').innerHTML = `
+    <figure class="mock"><figcaption>Oppstart av appen</figcaption>
+      <div class="splash" style="background:${f.bg};color:${f.raw}">${ikon(f, 0, 's-ikon')}${logo(f)}<div class="last"><i></i></div></div></figure>
+    <figure class="mock"><figcaption>Nettside og oppgavelinje</figcaption>
+      <div class="nett" style="background:${f.bg};color:${f.raw}">
+        <div class="n-nav"><span class="n-logo">${K8.logo(v, { raw: f.raw, byte: f.byte }, { oppsett: 'rs', skarp: true })}</span><span>Filer</span><span>Opprett</span><span>Priser</span><b style="background:${f.raw};color:${f.bg}">Logg inn</b></div>
+        <div class="n-hero"><h4>Alt du har laget.<br>På ett sted.</h4><p>Bilder, video og samtykker, ordnet og klart til å deles.</p></div>
+      </div>
+      <div class="tb">${'<i class="n"></i>'.repeat(4)}<i class="v">${ikon(f, 24)}</i>${'<i class="n"></i>'.repeat(3)}</div>
+      <div class="tb lys">${'<i class="n"></i>'.repeat(4)}<i class="v">${ikon(f, 24)}</i>${'<i class="n"></i>'.repeat(3)}</div>
+    </figure>`;
+  document.querySelectorAll('#bBruk button').forEach(b => b.onclick = () => { bruk = +b.dataset.v; tegn(); });
+}
+
+function verktoy() {
+  document.getElementById('verktoy').innerHTML = bryter('bFont', 'byte i', [['meno', 'Meno'], ['futura', 'Futura']], font) +
+    `<label><input type="checkbox" id="endo" ${endo ? 'checked' : ''}>by raw studios</label>` +
+    `<div class="hopp">${[...FARGER.map(f => f.nr), 'gronn'].map(n => `<a href="#f${n}">${n === 'gronn' ? 'grønn' : n}</a>`).join('')}</div>`;
+  document.querySelectorAll('#bFont button').forEach(b => b.onclick = () => { font = b.dataset.v; const y = scrollY; verktoy(); tegn(); scrollTo({ top: y, behavior: 'instant' }); });
+  document.getElementById('endo').onchange = e => { endo = e.target.checked; document.body.classList.toggle('uten-endo', !endo); };
+}
+
+window.__f = []; addEventListener('error', e => __f.push(e.message + ' @' + e.lineno));
+Promise.race([Promise.all(['900 100px meno-banner', '800 100px meno-banner', 'italic 400 100px meno-banner', '400 100px futura-pt', '600 100px futura-pt'].map(x => document.fonts.load(x))), new Promise(r => setTimeout(r, 4000))])
+  .then(() => { try { RB8(); verktoy(); tegn(); } catch (e) { __f.push(e.message); document.body.insertAdjacentHTML('afterbegin', '<pre style="padding:40px;white-space:pre-wrap">' + e.stack + '</pre>'); } });
+</script>
+</body>
+</html>
