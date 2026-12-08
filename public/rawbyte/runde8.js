@@ -68,7 +68,7 @@ const toF = t => ({ raw: t.raw, byte: t.byte });
 /* 16 px: to linjer blir uleselige, så der står en Meno-r og én piksel */
 const mikro = (u, o) => { const t = TEMA[K8.tema], r = blekk('r', MENO), xM = xh(MENO), sk = 262 / xM, q = xM * .36 * sk, tot = (r.r - r.l) * sk + q * 1.4, x = 256 - tot / 2 - r.l * sk, y = 256 + 131;
   return `${fg(u, K8.tema, o)}${tekst({ t: 'r', f: MENO, s: sk, x, y }, t.raw)}<rect x="${(x + r.r * sk + q * .4).toFixed(1)}" y="${(y - q).toFixed(1)}" width="${q.toFixed(1)}" height="${q.toFixed(1)}" fill="${t.byte !== t.raw ? t.byte : t.px}"/>`; };
-const ikon = (u, o, v) => { if (o.px <= 20) return mikro(u, o); const g = geo(v, { oppsett: o.oppsett || 'midt' });
+const ikon = (u, o, v) => { if (o.px <= 20) return mikro(u, o); const g = geo(v, { oppsett: o.oppsett || 'midt', maxB: o.maxB, maxH: o.maxH });
   return fg(u, K8.tema, o) + tegn(u, v, g, toF(TEMA[K8.tema]), { skarp: o.px <= 40 }); };
 K8.ikonSvg = (k, v, o = {}) => K.svg(ikon(RB.uid(), { px: 512, ...o }, v), o.vis || 0);
 

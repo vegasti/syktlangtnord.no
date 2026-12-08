@@ -143,7 +143,7 @@ function tegn() {
   const logo = f => `<div>${K8.logo(v, { raw: f.raw, byte: f.byte }, { oppsett: 'rs' })}<div class="endo">by <b>raw studios</b></div></div>`;
   /* Ikonet: legg fargen inn som tema i runde 7-motoren og tegn med runde 8 sitt ikon */
   const ikon = (f, px, cls = '') => { const id = 't' + (f.nr || 'g'); K.TEMA[id] = { bg: f.flis, raw: f.raw, byte: f.byte, px: f.byte, scene: 'mork' }; K8.tema = id;
-    return K.svg(k.ikon(RB.uid(), { px: px || 512, oppsett: 'rs' }, v), px, cls); };
+    return K.svg(k.ikon(RB.uid(), { px: px || 512, oppsett: 'rs', maxB: 290, maxH: 290 }, v), px, cls); };
 
   document.getElementById('par').innerHTML = `<figure>${rsLogo(F.beige)}<figcaption>Raw Studios</figcaption></figure><figure>${logo(FARGER[0])}<figcaption>Rawbyte</figcaption></figure>`;
 
